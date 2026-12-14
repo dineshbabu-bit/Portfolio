@@ -1,245 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dineshbabu s Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dineshbabu S — B.Tech Artificial Intelligence and Data Science student, developer and aspiring AI professional." />
+  <title>Dineshbabu S | AI & Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="#home" class="logo">Dineshbabu S</a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <label for="menu-toggle" class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </label>
-        </div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">D</span><span>DINESH<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
     </nav>
+  </header>
 
-    <!-- Hidden checkbox for mobile menu toggle -->
-    <input type="checkbox" id="menu-toggle" class="hidden-checkbox">
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">Hello, I'm <span class="highlight">Dineshbabu S</span></h1>
-                <h2 class="hero-subtitle">Frontend Developer</h2>
-                <p class="hero-description"> I am a frontend development student with hands-on experience in HTML and CSS. I focus on building responsive layouts and interactive UI designs while improving my skills through personal projects.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                </div>
-            </div>
-           <div class="hero-image">
-    <div class="image-placeholder">
-        <img src="dinesh.png" alt="Dinesh Profile">
-    </div>
-</div>
-
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+        <p class="intro">Hello, I'm</p>
+        <h1>Dineshbabu <span class="gradient-text">S.</span></h1>
+        <h2>B.Tech Student <span class="divider">/</span> Artificial Intelligence &amp; Data Science</h2>
+        <p class="hero-description">I enjoy building practical technology projects across AI, computer vision and web development. I’m continuously learning, experimenting and turning ideas into useful solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-secondary" href="assets/Dineshbabu-Resume.docx" download>Download resume <span>↓</span></a>
         </div>
+        <div class="social-links">
+          <a href="https://github.com/dineshbabu-bit" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/dinesh-babu-98a68a356" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:dineshbabus.ad24@bitsathy.ac.in">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative technology illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card">
+          <div class="core-top"><span>MY FOCUS</span><span class="core-live">● LEARNING</span></div>
+          <div class="core-symbol">⌘</div>
+          <div class="core-title">Build. Learn.<br><span class="gradient-text">Innovate.</span></div>
+          <div class="core-tags"><span>AI &amp; ML</span><span>Computer Vision</span><span>Web</span></div>
+        </div>
+        <div class="float-chip chip-python"><span class="chip-icon">Py</span> Python</div>
+        <div class="float-chip chip-ai"><span class="chip-icon">✳</span> AI / ML</div>
+        <div class="float-chip chip-code"><span class="chip-icon">{ }</span> Developer</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-               <div class="about-text">
-                    <p>
-                        I am a frontend developer student skilled in HTML and CSS. I focus on building responsive web pages and user-friendly interfaces. I enjoy learning new frontend concepts and improving my design skills through practical project
-                    </p>
-                    <div class="about-details">
-                        <div class="detail">
-                            <span class="detail-label">Location:</span>
-                            <span class="detail-value">Salem,Tamilnadu</span>
-                        </div>
-                        <div class="detail">
-                            <span class="detail-label">Email:</span>
-                            <span class="detail-value">dineshbabus.ad24@bitsathy.ac.in</span>
-                        </div>
-                        <div class="detail">
-                            <span class="detail-label">Education:</span>
-                            <span class="detail-value">Artificial intelligence and Data science </span>
-                        </div>
-                      
-                    </div>
-                </div>
-            </div>
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="section-kicker">01 / ABOUT ME</p><h2>Curious mind.<br><span class="gradient-text">Practical builder.</span></h2></div>
+      <div class="about-content">
+        <p class="about-lead">I’m an Artificial Intelligence and Data Science student at Bannari Amman Institute of Technology.</p>
+        <p>My academic and project experience has introduced me to programming, machine learning fundamentals, image processing, computer vision and full-stack web technologies. I like exploring how technology can solve real-world problems, and I’m keen to gain practical industry experience while strengthening my technical foundation.</p>
+        <div class="quick-facts">
+          <div><span class="fact-number">2028</span><span class="fact-label">Expected graduation</span></div>
+          <div><span class="fact-number">04</span><span class="fact-label">Featured projects</span></div>
+          <div><span class="fact-number">AI&amp;DS</span><span class="fact-label">Field of study</span></div>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">My Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Frontend</h3>
-                    <div class="skill">
-                        <span class="skill-name">HTML/CSS</span>
-                        <div class="skill-bar">
-                            <div class="skill-level html-css"></div>
-                        </div>
-                        <span class="skill-percent">95%</span>
-                    </div>
-                    <div class="skill">
-                        <span class="skill-name">JavaScript</span>
-                        <div class="skill-bar">
-                            <div class="skill-level javascript"></div>
-                        </div>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    
-                </div>
-                
-                
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Tools & Others</h3>
-                    <div class="skill">
-                        <span class="skill-name">Git</span>
-                        <div class="skill-bar">
-                            <div class="skill-level git"></div>
-                        </div>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="skill">
-                        <span class="skill-name">Figma</span>
-                        <div class="skill-bar">
-                            <div class="skill-level figma"></div>
-                        </div>
-                        <span class="skill-percent">85%</span>
-                    </div>
-                    <div class="skill">
-                        <span class="skill-name">chatgpt</span>
-                        <div class="skill-bar">
-                            <div class="skill-level aws"></div>
-                        </div>
-                        <span class="skill-percent">80%</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills I'm <span class="gradient-text">building.</span></h2><p class="section-subtitle">Technologies and foundations from my current learning journey.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Programming</h3><div class="skill-tags"><span>Python</span><span>C</span><span>Java</span><span>DSA</span></div></article>
+        <article class="skill-card"><div class="skill-icon">◫</div><h3>Web Technologies</h3><div class="skill-tags"><span>HTML</span><span>CSS</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Backend Development</h3><div class="skill-tags"><span>Node.js</span></div></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><h3>AI &amp; Machine Learning</h3><div class="skill-tags"><span>ML Fundamentals</span><span>Computer Vision</span><span>Image Processing</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⚙</div><h3>Developer Tools</h3><div class="skill-tags"><span>VS Code</span><span>Git</span></div></article>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">My Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-html5"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Music Player</h3>
-                        <p class="project-description">A responsive music player user interface built using HTML and CSS, featuring interactive controls, progress bar animation, and a modern UI design.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            
-                        </div>
-                        <a href="musicplayer.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-tasks"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title"> Underwater Garbage detection</h3>
-                        <p class="project-description">Developed an underwater garbage detection system using Python and basic machine learning techniques to analyze underwater images and identify waste materials. </p>
-                        <div class="project-tech">
-                            <span> Python</span>
-                            <span>Ml</span>
-                           
-                        </div>
-                        <a href="" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects &amp; <span class="gradient-text">experiments.</span></h2><p class="section-subtitle">A selection of academic and personal project work.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-top"><span class="project-index">01</span><span class="project-type">FULL-STACK / WEB</span></div>
+          <div class="project-art art-dashboard"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><div class="mock-side"></div><div class="mock-main"><div class="mock-line"></div><div class="mock-metrics"><b></b><b></b><b></b></div><div class="mock-chart"></div></div></div></div></div>
+          <h3>Smart Web Application Health Monitoring Dashboard</h3>
+          <p>A full-stack web application that analyzes website performance, accessibility, SEO and best practices using Google Lighthouse.</p>
+          <div class="project-tags"><span>Google Lighthouse</span><span>React</span><span>Node.js</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">02</span><span class="project-type">COMPUTER VISION</span></div>
+          <div class="project-art art-traffic"><div class="road"><i></i><i></i><i></i><span class="scan-box"></span></div></div>
+          <h3>Traffic Vision</h3><p>A computer vision project focused on analyzing road traffic from visual data.</p>
+          <div class="project-tags"><span>Computer Vision</span><span>Image Analysis</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">03</span><span class="project-type">SYSTEM CONCEPT</span></div>
+          <div class="project-art art-forest"><div class="tree tree-one">♠</div><div class="tree tree-two">♠</div><div class="tree tree-three">♠</div><div class="forest-horizon"></div></div>
+          <h3>Forest Management System</h3><p>A system concept for organizing and monitoring forest-related information.</p>
+          <div class="project-tags"><span>Information System</span><span>Monitoring</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">04</span><span class="project-type">AI / OBJECT DETECTION</span></div>
+          <div class="project-art art-ocean"><div class="bubble bubble-one"></div><div class="bubble bubble-two"></div><div class="trash-object">▱</div><div class="detection-frame">OBJECT DETECTED</div></div>
+          <h3>Underwater Garbage Detection</h3><p>An AI-based image detection project for identifying garbage in underwater environments.</p>
+          <div class="project-tags"><span>AI</span><span>Object Detection</span><span>Underwater Images</span></div>
+        </article>
+      </div>
+      <p class="project-note">Project descriptions are based on the information in my resume. More implementation details can be added as each project is documented.</p>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3 class="contact-subtitle">Contact Information</h3>
-                    <p>Feel free to reach out for collaborations</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>dineshbabus.ad24@bitsathy.ac.in</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+91 8667668077</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Salem,Tamilnadu</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://www.github.com/in/dinesh-babu"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/dinesh-babu-98a68a356?"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://www.instagram.com/in/_.dinxshx_._"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form action="#contact" method="get">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <section class="section education-section" id="education">
+      <div class="section-heading"><p class="section-kicker">04 / EDUCATION</p><h2>My learning <span class="gradient-text">path.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">2024 — 2028</div><div class="timeline-marker"></div><div class="timeline-body"><h3>B.Tech — Artificial Intelligence &amp; Data Science</h3><p class="institution">Bannari Amman Institute of Technology</p><p class="education-detail">CGPA: 6.5 <span class="timeline-status">IN PROGRESS</span></p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2024</div><div class="timeline-marker"></div><div class="timeline-body"><h3>Higher Secondary Certificate (HSC)</h3><p class="institution">The Little Flower Higher Secondary School, Salem</p><p class="education-detail">Percentage: 70%</p></div></article>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p class="copyright">© 2025 Dineshbabu All rights reserved.</p>
-            <p class="footer-note">Made with <i class="fas fa-heart"></i> and <i class="fas fa-code"></i></p>
+    <section class="section beyond-section">
+      <div class="section-heading"><p class="section-kicker">05 / BEYOND CODE</p><h2>What keeps me <span class="gradient-text">inspired.</span></h2></div>
+      <div class="beyond-grid">
+        <div class="beyond-card"><span>◉</span><h3>Continuous learning</h3><p>Improving skills through projects and learning experiences.</p></div>
+        <div class="beyond-card"><span>✦</span><h3>Creativity</h3><p>Combining technical ability with creative content interests.</p></div>
+        <div class="beyond-card"><span>◎</span><h3>Teamwork</h3><p>Enjoying collaboration and working towards shared goals.</p></div>
+        <div class="beyond-card"><span>🏀</span><h3>Basketball</h3><p>Playing basketball and listening to music.</p></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel">
+        <p class="section-kicker">06 / GET IN TOUCH</p>
+        <h2>Let's build something<br><span class="gradient-text">meaningful.</span></h2>
+        <p class="contact-intro">I’m interested in learning, collaborating on projects and exploring opportunities to grow as a technology professional.</p>
+        <a class="button button-primary contact-email" href="mailto:dineshbabus.ad24@bitsathy.ac.in">dineshbabus.ad24@bitsathy.ac.in <span>↗</span></a>
+        <div class="contact-details">
+          <a href="tel:+918667668077">+91 86676 68077</a>
+          <span>Salem, Tamil Nadu, India</span>
+          <a href="https://github.com/dineshbabu-bit" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/dinesh-babu-98a68a356" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">D</span><span>DINESH<span class="brand-dot">.</span></span></a><p>Designed &amp; built with curiosity. © <span id="year"></span> Dineshbabu S.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
